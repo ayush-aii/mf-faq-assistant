@@ -1,0 +1,23 @@
+id,category,scheme,source_type,url,description
+1,Scheme Page,Mirae Asset Large Cap Fund,AMC Official,https://miraeassetmf.co.in/schemes/mirae-asset-large-cap-fund,Scheme overview — objective, benchmark, riskometer
+2,Scheme Page,Mirae Asset Flexi Cap Fund,AMC Official,https://miraeassetmf.co.in/schemes/mirae-asset-flexi-cap-fund,Scheme overview — objective, benchmark, riskometer
+3,Scheme Page,Mirae Asset ELSS Tax Saver Fund,AMC Official,https://miraeassetmf.co.in/schemes/mirae-asset-elss-tax-saver-fund,Scheme overview — lock-in, tax benefit, benchmark
+4,Factsheet,All Mirae Asset Schemes,AMC Official,https://miraeassetmf.co.in/uploads/factsheet/Mirae_Asset_Mutual_Fund_Factsheet.pdf,Monthly factsheet — expense ratios, AUM, portfolio data
+5,Charges & Loads,All Mirae Asset Schemes,AMC Official,https://miraeassetmf.co.in/schemes/charges,Exit load and charges for all Mirae Asset schemes
+6,SID,Mirae Asset Large Cap Fund,AMC Official,https://miraeassetmf.co.in/uploads/SID/SID-Mirae-Asset-Large-Cap-Fund.pdf,Scheme Information Document — detailed fund rules
+7,SID,Mirae Asset ELSS Tax Saver Fund,AMC Official,https://miraeassetmf.co.in/uploads/SID/SID-Mirae-Asset-ELSS-Tax-Saver-Fund.pdf,Scheme Information Document — lock-in, exit load
+8,KIM,Mirae Asset Large Cap Fund,AMC Official,https://miraeassetmf.co.in/uploads/KIM/KIM-Mirae-Asset-Large-Cap-Fund.pdf,Key Information Memorandum — minimum SIP, lump sum
+9,KIM,Mirae Asset Flexi Cap Fund,AMC Official,https://miraeassetmf.co.in/uploads/KIM/KIM-Mirae-Asset-Flexi-Cap-Fund.pdf,Key Information Memorandum — minimum SIP, lump sum
+10,KIM,Mirae Asset ELSS Tax Saver Fund,AMC Official,https://miraeassetmf.co.in/uploads/KIM/KIM-Mirae-Asset-ELSS-Tax-Saver-Fund.pdf,Key Information Memorandum — lock-in, minimum investment
+11,Fund Page,Mirae Asset Large Cap Fund,Groww,https://groww.in/mutual-funds/mirae-asset-large-cap-fund-direct-plan-growth,Groww listing — live expense ratio, SIP minimum
+12,Fund Page,Mirae Asset Flexi Cap Fund,Groww,https://groww.in/mutual-funds/mirae-asset-flexi-cap-fund-direct-plan-growth,Groww listing — live expense ratio, SIP minimum
+13,Fund Page,Mirae Asset ELSS Tax Saver Fund,Groww,https://groww.in/mutual-funds/mirae-asset-elss-tax-saver-direct-growth,Groww listing — lock-in display, SIP minimum
+14,Help Article,Statement Download,Groww,https://groww.in/blog/how-to-download-capital-gain-statement-on-groww,Step-by-step guide to downloading capital gains statement on Groww
+15,Help Article,Account Statement,Groww,https://groww.in/blog/consolidated-account-statement,How to download Consolidated Account Statement (CAS)
+16,Investor Education,Expense Ratio,AMFI,https://www.amfiindia.com/investor-corner/know-your-mf/expense-ratio,Official definition and explanation of expense ratio
+17,Investor Education,Account Statement,AMFI,https://www.amfiindia.com/investor-corner/know-your-mf/get-your-account-statement,How to get mutual fund account statement via AMFI
+18,Investor Education,General,AMFI,https://www.amfiindia.com/investor-corner/investor-awareness,AMFI investor education and awareness hub
+19,Regulatory Circular,Riskometer,SEBI,https://www.sebi.gov.in/legal/circulars/oct-2020/product-labeling-in-mutual-funds_47990.html,SEBI circular on product labelling and riskometer methodology
+20,Regulatory Circular,ELSS Rules,SEBI,https://www.sebi.gov.in/legal/circulars/dec-2005/amendment-to-the-equity-linked-savings-scheme-1992-elss-_9977.html,SEBI rules for ELSS — 3-year lock-in statutory basis
+21,Statement Portal,CAS / Account Statement,MF Central,https://www.mfcentral.com/,AMFI's MF Central portal for consolidated account statements
+22,Regulatory Data,Expense Ratio Disclosure,SEBI,https://www.sebi.gov.in/legal/circulars/sep-2018/categorization-and-rationalization-of-mutual-fund-schemes_40137.html,SEBI circular on scheme categorization including expense ratio caps
